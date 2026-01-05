@@ -56,3 +56,7 @@ The following queries are implemented:
 
 - PostgreSQL
 - Beekeeper Studio
+
+## ERD LINK
+
+- https://lucid.app/lucidchart/b3d9d81e-7d1a-4cd6-bf0c-662414da35e8/edit?invitationId=inv_d7046483-2b5c-458f-b079-23a8eacd5121&page=0_0#
